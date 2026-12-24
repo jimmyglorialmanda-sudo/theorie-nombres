@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À propos — Théorie des Nombres</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="about">
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">Théorie des Nombres <span>· Publications</span></a>
+      <nav>
+        <a href="index.html">Accueil</a>
+        <a href="publications.html">Publications</a>
+        <a href="about.html" class="active">À propos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="section-title">À propos</h1>
+    <div class="about-content">
+      <p>
+        Ce site regroupe des publications scientifiques en <strong>théorie des nombres</strong>.
+        Il est conçu pour être simple, lisible et facilement extensible.
+      </p>
+
+      <h2>Objectifs</h2>
+      <p>
+        Mettre à disposition des articles, notes et prépublications dans les domaines suivants :
+      </p>
+      <ul style="margin: 0.75rem 0 1rem 1.5rem;">
+        <li>Formes modulaires et formes automorphes</li>
+        <li>Courbes elliptiques et variétés abéliennes</li>
+        <li>Fonctions $L$ et fonctions zêta</li>
+        <li>Géométrie arithmétique</li>
+        <li>Théorie analytique des nombres</li>
+        <li>Approximation diophantienne et transcendance</li>
+      </ul>
+
+      <h2>Comment ajouter un article</h2>
+      <p>
+        Il suffit d’éditer le fichier <code>data/articles.json</code> et d’y ajouter un nouvel objet
+        avec les champs : <code>id</code>, <code>title</code>, <code>authors</code>, <code>date</code>,
+        <code>year</code>, <code>themes</code>, <code>abstract</code>, <code>keywords</code>,
+        <code>pdf</code> (lien optionnel) et <code>content</code> (HTML avec formules en $...$ ou $$...$$).
+      </p>
+
+      <h2>Hébergement</h2>
+      <p>
+        Ce site est entièrement statique et peut être déployé gratuitement sur
+        <strong>GitHub Pages</strong>, Netlify ou Cloudflare Pages.
+      </p>
+
+      <h2>Contact</h2>
+      <p>
+        Pour toute suggestion ou contribution, ouvrez une <em>issue</em> sur le dépôt GitHub du projet.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <p>Site de publications en théorie des nombres · Déployé sur GitHub Pages</p>
+  </footer>
+
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <script defer src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "modularity-elliptic-curves",
+    "title": "Sur la modularité des courbes elliptiques sur $\\mathbb{Q}$",
+    "authors": ["A. Wiles", "R. Taylor"],
+    "date": "1995-05-01",
+    "year": 1995,
+    "themes": ["courbes-elliptiques", "formes-modulaires"],
+    "abstract": "Nous démontrons que toute courbe elliptique semi-stable définie sur le corps des rationnels est modulaire. Ce résultat implique le grand théorème de Fermat.",
+    "keywords": ["modularité", "courbes elliptiques", "Fermat"],
+    "pdf": "#",
+    "content": "<p>Le présent article établit la modularité des courbes elliptiques semi-stables sur $\\mathbb{Q}$. La preuve combine des techniques de déformations galoisiennes et de théorie des formes modulaires.</p><h2>Énoncé principal</h2><p>Toute courbe elliptique $E/\\mathbb{Q}$ semi-stable est modulaire, c'est-à-dire qu'il existe une forme modulaire $f$ de poids 2 telle que $L(E,s) = L(f,s)$.</p>"
+  },
+  {
+    "id": "bsd-conjecture-notes",
+    "title": "Notes sur la conjecture de Birch et Swinnerton-Dyer",
+    "authors": ["J. Coates", "A. Wiles"],
+    "date": "1977-01-15",
+    "year": 1977,
+    "themes": ["courbes-elliptiques", "l-fonctions"],
+    "abstract": "Nous prouvons la conjecture de Birch et Swinnerton-Dyer pour les courbes elliptiques à multiplication complexe lorsque le rang analytique est au plus 1.",
+    "keywords": ["BSD", "rang", "L-fonctions", "multiplication complexe"],
+    "pdf": "#",
+    "content": "<p>La conjecture de Birch et Swinnerton-Dyer relie le rang du groupe de Mordell-Weil d'une courbe elliptique à l'ordre d'annulation de sa fonction $L$ en $s=1$.</p><h2>Résultat principal</h2><p>Si $E$ possède une multiplication complexe et $\\mathrm{ord}_{s=1} L(E,s) \\leq 1$, alors le rang de $E(\\mathbb{Q})$ est égal à cet ordre.</p>"
+  },
+  {
+    "id": "riemann-zeta-zeros",
+    "title": "Sur la distribution des zéros de la fonction zêta de Riemann",
+    "authors": ["A. Selberg"],
+    "date": "1942-06-01",
+    "year": 1942,
+    "themes": ["theorie-analytique", "l-fonctions"],
+    "abstract": "Une étude asymptotique de la distribution des zéros non triviaux de $\\zeta(s)$ sur la bande critique, avec des applications à la répartition des nombres premiers.",
+    "keywords": ["fonction zêta", "zéros", "hypothèse de Riemann"],
+    "pdf": "#",
+    "content": "<p>Nous établissons des estimations précises concernant la densité des zéros de $\\zeta(s)$ dans la bande critique $0 < \\mathrm{Re}(s) < 1$.</p><h2>Formule explicite</h2><p>La formule de Riemann-von Mangoldt et les estimations de Selberg permettent de quantifier les oscillations de $\\psi(x) - x$.</p>"
+  },
+  {
+    "id": "modular-forms-l-functions",
+    "title": "Formes modulaires et fonctions $L$ associées",
+    "authors": ["G. Shimura"],
+    "date": "1971-03-12",
+    "year": 1971,
+    "themes": ["formes-modulaires", "l-fonctions"],
+    "abstract": "Construction des fonctions $L$ attachées aux formes modulaires de poids entier et étude de leurs propriétés analytiques, notamment le prolongement méromorphe et les équations fonctionnelles.",
+    "keywords": ["formes modulaires", "fonctions L", "équation fonctionnelle"],
+    "pdf": "#",
+    "content": "<p>À toute forme modulaire primitive $f$ de poids $k$ et de niveau $N$ on associe une fonction $L(f,s)$ qui admet un prolongement analytique à tout le plan complexe.</p><h2>Équation fonctionnelle</h2><p>La fonction complétée $\\Lambda(f,s) = (2\\pi)^{-s}\\Gamma(s) L(f,s)$ satisfait $\\Lambda(f,s) = \\varepsilon \\Lambda(f,k-s)$ où $\\varepsilon = \\pm 1$.</p>"
+  },
+  {
+    "id": "diophantine-approximation",
+    "title": "Approximations diophantiennes et nombres transcendants",
+    "authors": ["A. Baker"],
+    "date": "1966-11-08",
+    "year": 1966,
+    "themes": ["approximation-diophantienne", "theorie-analytique"],
+    "abstract": "Nouvelles méthodes effectives pour l'étude des approximations linéaires de logarithmes de nombres algébriques, avec applications à la transcendance et aux équations diophantiennes.",
+    "keywords": ["Baker", "transcendance", "logarithmes"],
+    "pdf": "#",
+    "content": "<p>Les formes linéaires en logarithmes permettent d'obtenir des minorations effectives qui résolvent de nombreuses questions de transcendance.</p><h2>Théorème de Baker</h2><p>Si $\\alpha_1,\\dots,\\alpha_n$ sont des nombres algébriques non nuls et $b_1,\\dots,b_n$ des entiers, alors $|b_1\\log\\alpha_1 + \\cdots + b_n\\log\\alpha_n|$ est soit nul, soit minoré explicitement.</p>"
+  },
+  {
+    "id": "arithmetic-geometry-intro",
+    "title": "Introduction à la géométrie arithmétique des schémas",
+    "authors": ["A. Grothendieck"],
+    "date": "1960-01-01",
+    "year": 1960,
+    "themes": ["geometrie-arithmetique"],
+    "abstract": "Fondements de la théorie des schémas et applications à la géométrie algébrique sur les anneaux d'entiers, préparant le terrain pour la cohomologie étale et les conjectures de Weil.",
+    "keywords": ["schémas", "géométrie arithmétique", "cohomologie"],
+    "pdf": "#",
+    "content": "<p>La notion de schéma permet d'unifier la géométrie algébrique classique et la théorie des nombres via les spectres d'anneaux.</p><h2>Points de vue</h2><p>Un schéma sur $\\mathrm{Spec}(\\mathbb{Z})$ encode simultanément des variétés sur $\\mathbb{Q}$ et leurs réductions modulo $p$.</p>"
+  }
+]
